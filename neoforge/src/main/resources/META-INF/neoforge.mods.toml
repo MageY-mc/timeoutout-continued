@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "timeoutout"
+version = "${version}"
+displayName = "TimeOutOut (Continued)"
+authors = "Potatoboy9999, Megastary (Original Authors); Community Continuation Maintainer"
+description = '''
+Unofficial community continuation for Minecraft 26.x (Fabric & NeoForge).
+Allows configuring connection read, login, and keep-alive timeout values.
+'''
+iconFile = "assets/timeoutout/icon.png"
+
+[[mixins]]
+config = "timeoutout.mixins.json"
+
+[[dependencies.timeoutout]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.timeoutout]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"

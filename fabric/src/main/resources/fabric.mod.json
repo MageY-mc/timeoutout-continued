@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "timeoutout",
+  "version": "${version}",
+  "name": "TimeOutOut (Continued)",
+  "description": "Unofficial Minecraft 26.x continuation of TimeOutOut. Allows configuring connection read, login, and keep-alive timeouts.",
+  "authors": [
+    "Potatoboy9999",
+    "Megastary",
+    "Community Continuation Maintainer"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/timeoutout-continued",
+    "sources": "https://github.com/MageY-mc/timeoutout-continued",
+    "issues": "https://github.com/MageY-mc/timeoutout-continued/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/timeoutout/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "us.potatoboy.timeoutout.fabric.TimeOutOutFabric"
+    ]
+  },
+  "mixins": [
+    "timeoutout.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.3",
+    "java": ">=25"
+  }
+}
